@@ -1,0 +1,5 @@
+.env
+users/migrations/*
+.idea
+venv
+db.sqlite3
